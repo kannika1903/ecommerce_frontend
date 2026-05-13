@@ -1,0 +1,92 @@
+.order-success-container {
+    display: flex;
+    justify-content: center;
+    padding: 30px;
+  }
+  
+  .order-card {
+    width: 100%;
+    max-width: 650px;
+    background: #ffffff;
+    padding: 25px 30px;
+    border-radius: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+  
+  .order-card h2 {
+    text-align: center;
+    color: #2e7d32;
+    margin-bottom: 10px;
+  }
+  
+  .order-id {
+    text-align: center;
+    font-size: 15px;
+    color: #444;
+  }
+  
+  .order-status {
+    text-align: center;
+    font-size: 14px;
+    color: #555;
+  }
+  
+  .order-status span {
+    color: #1976d2;
+    font-weight: bold;
+  }
+  
+  .items-list {
+    margin-top: 15px;
+  }
+  
+  .item-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+  }
+  
+  .item-row img {
+    width: 60px;
+    height: 60px;
+    margin-right: 12px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  
+  .delivery-address {
+    background: #f7f7f7;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 8px;
+  }
+  
+  .total-amount {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 18px;
+    font-weight: bold;
+  }
+  
+  .total-amount span {
+    color: #d32f2f;
+  }
+  
+  .continue-btn {
+    display: block;
+    text-align: center;
+    background: #1976d2;
+    color: white;
+    padding: 12px;
+    border-radius: 8px;
+    margin-top: 20px;
+    text-decoration: none;
+    font-size: 16px;
+  }
+  
+  .continue-btn:hover {
+    background: #0d47a1;
+  }
+  

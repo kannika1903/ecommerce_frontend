@@ -1,0 +1,38 @@
+.info-page {
+  min-height: 48vh;
+  padding: 42px 16px;
+  background: #f8fafc;
+}
+
+.info-panel {
+  max-width: 860px;
+  margin: 0 auto;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 34px;
+  box-shadow: 0 8px 22px rgba(15, 23, 42, 0.06);
+}
+
+.info-panel h1 {
+  margin: 0 0 14px;
+  color: #111827;
+  font-size: 30px;
+}
+
+.info-panel p {
+  margin: 0;
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+@media (max-width: 480px) {
+  .info-panel {
+    padding: 24px;
+  }
+
+  .info-panel h1 {
+    font-size: 24px;
+  }
+}

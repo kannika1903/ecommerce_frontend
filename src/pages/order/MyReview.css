@@ -1,0 +1,317 @@
+/* ======================== */
+/* PAGE CONTAINER */
+/* ======================== */
+.my-orders-page,
+.my-reviews-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Inter", sans-serif;
+  color: #333;
+}
+
+/* ======================== */
+/* PAGE TITLE */
+/* ======================== */
+.my-orders-page h2,
+.my-reviews-page .page-title {
+  text-align: center;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+}
+
+/* ======================== */
+/* LOADING / EMPTY STATES */
+/* ======================== */
+.loading,
+.no-orders,
+.no-reviews {
+  text-align: center;
+  font-size: 18px;
+  color: #888;
+  margin-top: 30px;
+}
+
+/* ======================== */
+/* ORDERS / REVIEWS LIST */
+/* ======================== */
+.orders-list,
+.reviews-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+/* ======================== */
+/* ORDER CARD */
+/* ======================== */
+.order-card {
+  background: #fff;
+  padding: 18px 22px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.order-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0,0,0,0.12);
+}
+
+.order-card p {
+  margin: 5px 0;
+  font-size: 16px;
+}
+
+.order-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.details-btn,
+.cancel-btn {
+  padding: 8px 18px;
+  font-size: 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+
+.details-btn {
+  background: #2563eb;
+  color: #fff;
+  text-decoration: none;
+}
+
+.details-btn:hover {
+  background: #1e40af;
+}
+
+.cancel-btn {
+  background: #ef4444;
+  color: #fff;
+}
+
+.cancel-btn:hover {
+  background: #c41f2b;
+}
+
+/* ======================== */
+/* REVIEW CARD */
+/* ======================== */
+.review-card {
+  background: #fff;
+  padding: 18px 20px;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.review-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.12);
+}
+
+/* PRODUCT INFO INSIDE REVIEW */
+.review-product {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.product-image {
+  width: 80px;
+  height: 80px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.product-info {
+  flex: 1;
+}
+
+.product-name {
+  font-size: 17px;
+  font-weight: 600;
+  color: #111;
+}
+
+.review-date {
+  font-size: 14px;
+  color: #777;
+}
+
+/* REVIEW CONTENT */
+.review-content {
+  font-size: 15px;
+  color: #333;
+}
+
+/* REVIEW ACTION BUTTONS */
+.review-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+.edit-btn,
+.delete-btn {
+  padding: 6px 16px;
+  font-size: 14px;
+  border-radius: 6px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  min-width: 80px;
+  transition: 0.2s;
+}
+
+.edit-btn {
+  background: #2563eb;
+  color: white;
+}
+
+.edit-btn:hover {
+  background: #1e40af;
+}
+
+.delete-btn {
+  background: #ef4444;
+  color: white;
+}
+
+.delete-btn:hover {
+  background: #c41f2b;
+}
+
+/* ======================== */
+/* MODAL / EDIT OVERLAY */
+/* ======================== */
+.review-edit-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+}
+
+.review-edit-box {
+  background: #fff;
+  width: 450px;
+  padding: 25px;
+  border-radius: 14px;
+  animation: scaleIn 0.2s ease-in-out;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.25);
+}
+
+@keyframes scaleIn {
+  from { transform: scale(0.85); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}
+
+.edit-title {
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.edit-stars {
+  font-size: 28px;
+  text-align: center;
+  margin-bottom: 15px;
+  cursor: pointer;
+}
+
+.star-icon {
+  color: #ccc;
+  transition: 0.2s;
+}
+
+.star-icon.active,
+.star-icon:hover {
+  color: #ffb400;
+}
+
+.edit-textarea {
+  width: 100%;
+  height: 120px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  padding: 10px;
+  font-size: 15px;
+  outline: none;
+  resize: none;
+  transition: border 0.2s;
+}
+
+.edit-textarea:focus {
+  border-color: #ffb400;
+}
+
+.edit-buttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.save-review-btn {
+  background: #ffb400;
+  border: none;
+  padding: 10px 18px;
+  color: white;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.save-review-btn:hover {
+  background: #e09e00;
+}
+
+.cancel-review-btn {
+  background: #ddd;
+  border: none;
+  padding: 10px 18px;
+  color: #333;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.cancel-review-btn:hover {
+  background: #bbb;
+}
+
+/* ======================== */
+/* RESPONSIVE DESIGN */
+/* ======================== */
+@media (max-width: 768px) {
+  .review-product {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .orders-list,
+  .reviews-list {
+    gap: 15px;
+  }
+
+  .review-edit-box {
+    width: 90%;
+  }
+}

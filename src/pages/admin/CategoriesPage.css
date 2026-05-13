@@ -1,0 +1,172 @@
+/* =========================
+   PAGE LAYOUT
+========================= */
+.categories-page {
+  padding: 24px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.categories-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.categories-header h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.categories-header p {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+.btn-primary {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: 0.2s;
+}
+
+.btn-primary:hover {
+  background: #1e40af;
+}
+
+.btn-secondary {
+  background: #e5e7eb;
+  color: #111827;
+  border: none;
+  padding: 9px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-edit {
+  background: #ecfeff;
+  color: #0369a1;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 999px;
+  margin-right: 8px;
+  cursor: pointer;
+}
+
+.btn-delete {
+  background: #fee2e2;
+  color: #b91c1c;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 999px;
+  cursor: pointer;
+}
+
+/* =========================
+   FORM CARD
+========================= */
+.category-form-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 22px;
+  max-width: 520px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.category-form-card h2 {
+  margin-bottom: 16px;
+  font-size: 20px;
+}
+
+.category-form-card label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.category-form-card input,
+.category-form-card select {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+  font-size: 14px;
+}
+
+.category-form-card input:focus,
+.category-form-card select:focus {
+  outline: none;
+  border-color: #2563eb;
+}
+
+.form-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 18px;
+}
+
+/* =========================
+   LIST CARD
+========================= */
+.category-list-card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+}
+
+.category-list-card h2 {
+  font-size: 18px;
+  margin-bottom: 14px;
+}
+
+/* =========================
+   CATEGORY LIST
+========================= */
+.category-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.category-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 10px;
+  border-bottom: 1px solid #e5e7eb;
+  font-size: 14px;
+}
+
+.category-item:last-child {
+  border-bottom: none;
+}
+
+.category-item span {
+  font-weight: 500;
+  color: #111827;
+}
+
+/* =========================
+   INFO / STATES
+========================= */
+.loading-text {
+  color: #6b7280;
+}
+
+.error-text {
+  color: #dc2626;
+  font-weight: 500;
+}

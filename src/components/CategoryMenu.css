@@ -1,0 +1,130 @@
+/* NAVBAR */
+.navbar-category-menu {
+  display: flex;
+  gap: 40px;
+  padding: 12px 40px;
+  background: #fff;
+  border-bottom: 1px solid #eee;
+  font-family: Arial, sans-serif;
+}
+
+.navbar-category {
+  position: relative;
+}
+
+.navbar-category-title {
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.navbar-category-title:hover {
+  color: #2874f0;
+}
+
+/* MEGA MENU */
+.mega-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  display: flex;
+  background: #fff;
+  box-shadow: 0 8px 30px rgba(0,0,0,0.15);
+  border-radius: 8px;
+  z-index: 999;
+  padding: 20px;
+}
+
+/* LEFT COLUMN – Level 1 children */
+.mega-left {
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  border-right: 1px solid #eee;
+}
+
+.mega-left-item {
+  position: relative;
+  padding: 10px 16px;
+  cursor: pointer;
+  transition: background 0.2s, font-weight 0.2s;
+}
+
+.mega-left-item:hover,
+.mega-left-item.active {
+  background: #f1f3f6;
+  font-weight: 600;
+}
+
+/* Submenu – Level 2 */
+.sub-menu {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background: #fff;
+  min-width: 180px;
+  border-left: 1px solid #eee;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+  padding: 10px 0;
+  z-index: 998;
+}
+
+.sub-menu-item {
+  padding: 8px 16px;
+  white-space: nowrap;
+  cursor: pointer;
+  position: relative;
+}
+
+.sub-menu-item:hover {
+  background: #f1f3f6;
+  font-weight: 500;
+}
+
+/* Sub-sub-menu – Level 3 */
+.sub-sub-menu {
+  position: absolute;
+  top: 0;
+  left: 100%;
+  background: #fff;
+  min-width: 160px;
+  border-left: 1px solid #eee;
+  box-shadow: 2px 0 8px rgba(0,0,0,0.1);
+  padding: 10px 0;
+  z-index: 997;
+}
+
+.sub-sub-menu-item {
+  padding: 6px 16px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.sub-sub-menu-item:hover {
+  background: #f1f3f6;
+  font-weight: 500;
+}
+/* Level 3 submenu */
+.sub-menu {
+  position: absolute;
+  top: 0;
+  left: 100%; /* right of level 2 */
+  display: flex;
+  flex-direction: column;
+  background: #f9f9f9;
+  border: 1px solid #ccc;
+  min-width: 180px;
+  z-index: 200;
+}
+
+/* Level 4 submenu */
+.sub-sub-menu {
+  position: absolute;
+  top: 0;
+  left: 100%; /* right of level 3 */
+  display: flex;
+  flex-direction: column;
+  background: #f1f1f1;
+  border: 1px solid #ccc;
+  min-width: 180px;
+  z-index: 300;
+}

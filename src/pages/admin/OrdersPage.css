@@ -1,0 +1,261 @@
+/* PAGE WRAPPER */
+.orders-page {
+  padding: 30px 40px;
+  background: #f8fafc;
+  min-height: 100vh;
+  font-family: "Inter", system-ui, sans-serif;
+  color: #333;
+}
+
+/* PAGE TITLE */
+.orders-page > h1 {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 24px;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+
+/* INFO / ERROR TEXT */
+.orders-info, .orders-error {
+  font-size: 14px;
+  margin-bottom: 15px;
+}
+
+.orders-info {
+  color: #6b7280;
+}
+
+.orders-error {
+  color: #e11d48; /* Red color for errors */
+}
+
+/* CARD AROUND TABLE */
+.orders-card {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #e5e7eb;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  margin-bottom: 30px;
+}
+
+/* CARD HEADER */
+.orders-card-header {
+  padding: 20px;
+  border-bottom: 2px solid #e5e7eb;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.orders-card-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+}
+
+.orders-card-header span {
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* TABLE WRAPPER */
+.orders-table-wrapper {
+  overflow-x: auto;
+}
+
+/* TABLE */
+.orders-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 760px;
+  background-color: #fff;
+}
+
+.orders-table thead {
+  background: #f3f4f6;
+}
+
+.orders-table th {
+  padding: 14px 20px;
+  text-align: center;
+  font-size: 14px;
+  font-weight: 600;
+  color: #4b5563;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.orders-table td {
+  padding: 14px 20px;
+  font-size: 14px;
+  color: #111827;
+  border-top: 1px solid #e5e7eb;
+  vertical-align: middle;
+}
+
+.orders-table tbody tr:hover {
+  background: #f9fafb;
+}
+
+/* ID COLUMN */
+.orders-table th:first-child,
+.orders-table td:first-child {
+  width: 90px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+/* STATUS COLUMN WIDTH */
+.orders-table th:nth-child(4),
+.orders-table td:nth-child(4) {
+  width: 220px; /* Adjusted width */
+}
+
+/* STATUS CELL: badge + select in one line */
+.status-cell {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* STATUS BADGE */
+.order-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border-radius: 999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+  white-space: nowrap;
+  color: #fff;
+}
+
+/* STATUS COLORS */
+.status-PENDING {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-CONFIRMED {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status-IN_TRANSIT {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.status-OUT_FOR_DELIVERY {
+  background: #bbf7d0;
+  color: #15803d;
+}
+
+.status-DELIVERED {
+  background: #bbf7d0;
+  color: #15803d;
+}
+
+.status-CANCELED {
+  background: #fecaca;
+  color: #b91c1c;
+}
+
+/* STATUS SELECT (compact pill) */
+.status-select {
+  padding: 5px 12px;
+  font-size: 12px;
+  border-radius: 999px;
+  border: 1px solid #e5e7eb;
+  background: #f9fafb;
+  color: #374151;
+  outline: none;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.status-select:hover {
+  background-color: #e0f2fe;
+}
+
+/* PAYMENT BADGE */
+.payment-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 90px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.payment-PAID {
+  background: #ecfdf5;
+  color: #16a34a;
+}
+
+.payment-PENDING {
+  background: #fef9c3;
+  color: #92400e;
+}
+
+.payment-FAILED {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+/* DELETE BUTTON */
+.delete-btn {
+  padding: 8px 15px;
+  border-radius: 999px;
+  border: none;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #fef2f2;
+  color: #dc2626;
+  transition: background 0.15s ease, transform 0.15s ease;
+}
+
+.delete-btn:hover {
+  background: #fee2e2;
+  transform: translateY(-1px);
+}
+
+/* EMPTY STATE */
+.orders-empty {
+  text-align: center;
+  padding: 24px 16px;
+  color: #6b7280;
+  font-size: 16px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .orders-page {
+    padding: 16px;
+  }
+
+  .orders-table th,
+  .orders-table td {
+    padding: 10px 12px;
+  }
+
+  .status-cell {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .orders-card-header h2 {
+    font-size: 14px;
+  }
+}

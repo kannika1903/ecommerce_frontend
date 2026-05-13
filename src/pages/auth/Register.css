@@ -1,0 +1,134 @@
+@import "./Login.css";
+
+.register-page {
+  display: grid;
+  grid-template-columns: minmax(0, 636px) 460px;
+  gap: 24px;
+  align-content: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 12% 12%, rgba(37, 99, 235, 0.1), transparent 26%),
+    radial-gradient(circle at 88% 18%, rgba(255, 107, 22, 0.12), transparent 24%),
+    linear-gradient(135deg, #ffffff 0%, #f8fafc 46%, #eef2ff 100%);
+}
+
+.register-page .auth-copy,
+.register-page .auth-card {
+  min-height: 650px;
+  animation: fadeUp 0.5s ease;
+}
+
+.register-page .auth-copy {
+  overflow: hidden;
+  background:
+    radial-gradient(circle at 82% 18%, rgba(255, 107, 22, 0.18), transparent 30%),
+    linear-gradient(145deg, #0f172a 0%, #1e40af 58%, #0f766e 100%);
+  border-radius: 28px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.18);
+}
+
+.register-page .auth-badge {
+  background: rgba(255, 107, 22, 0.16);
+  border-color: rgba(255, 107, 22, 0.32);
+  color: #fed7aa;
+}
+
+.register-page .auth-card {
+  background: rgba(255, 255, 255, 0.84);
+  border: 1px solid rgba(226, 232, 240, 0.95);
+  border-radius: 28px;
+  box-shadow: 0 24px 60px rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+}
+
+.register-page .auth-card-header span,
+.register-page .auth-switch a {
+  color: #2563eb;
+}
+
+.register-page .auth-card-header span {
+  color: #ff6b16;
+}
+
+.register-page .auth-card-header h2 {
+  color: #0f172a;
+}
+
+.register-page .auth-card-header p,
+.register-page .auth-switch {
+  color: #64748b;
+}
+
+.register-page .auth-field > span {
+  color: #1f2937;
+}
+
+.register-page .auth-field > div {
+  background: #f8fafc;
+  border-color: #e2e8f0;
+}
+
+.register-page .auth-field > div:hover {
+  background: #ffffff;
+  border-color: #bfdbfe;
+}
+
+.register-page .auth-field svg {
+  color: #2563eb;
+}
+
+.register-page .auth-field input {
+  color: #0f172a;
+}
+
+.register-page .auth-field input::placeholder {
+  color: #94a3b8;
+}
+
+.register-page .auth-field > div:focus-within {
+  border-color: #2563eb;
+  box-shadow:
+    0 0 0 4px rgba(37, 99, 235, 0.11),
+    0 12px 28px rgba(37, 99, 235, 0.1);
+}
+
+.register-page .auth-submit {
+  background: linear-gradient(135deg, #2563eb, #ff6b16);
+  box-shadow: 0 14px 28px rgba(37, 99, 235, 0.2);
+}
+
+.register-page .auth-submit:hover:not(:disabled) {
+  box-shadow: 0 18px 36px rgba(255, 107, 22, 0.22);
+}
+
+.password-meter {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 8px;
+  margin: -4px 0 18px;
+}
+
+.password-meter span {
+  height: 5px;
+  border-radius: 999px;
+  background: #e2e8f0;
+}
+
+.password-meter.score-1 span:nth-child(1) {
+  background: #fb7185;
+}
+
+.password-meter.score-2 span:nth-child(-n + 2) {
+  background: #ff6b16;
+}
+
+.password-meter.score-3 span {
+  background: #16a34a;
+}
+
+@media (max-width: 950px) {
+  .register-page {
+    grid-template-columns: minmax(0, 560px);
+  }
+}

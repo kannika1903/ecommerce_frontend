@@ -1,0 +1,246 @@
+/* PAGE WRAPPER */
+.orders-page {
+    padding: 24px 32px;
+    background: #f3f4f6;
+    min-height: 100vh;
+    font-family: -apple-system, BlinkMacSystemFont, "Inter", system-ui, sans-serif;
+    color: #111827;
+  }
+  
+  /* PAGE TITLE */
+  .orders-page > h1 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  
+  /* CARD */
+  .orders-card {
+    background: #ffffff;
+    border-radius: 16px;
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 12px 30px rgba(15, 23, 42, 0.06);
+    overflow: hidden;
+  }
+  
+  /* CARD HEADER */
+  .orders-card-header {
+    padding: 14px 20px;
+    border-bottom: 1px solid #e5e7eb;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .orders-card-header h2 {
+    font-size: 16px;
+    font-weight: 600;
+    margin: 0;
+  }
+  
+  .orders-card-header span {
+    font-size: 12px;
+    color: #6b7280;
+  }
+  
+  /* TABLE WRAPPER */
+  .orders-table-wrapper {
+    overflow-x: auto;
+  }
+  
+  /* TABLE */
+  .orders-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 720px;
+  }
+  
+  .orders-table thead {
+    background: #f9fafb;
+  }
+  
+  .orders-table th {
+    padding: 12px 18px;
+    text-align: left;
+    font-size: 12px;
+    font-weight: 600;
+    color: #6b7280;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+  }
+  
+  .orders-table td {
+    padding: 12px 18px;
+    font-size: 14px;
+    border-top: 1px solid #f3f4f6;
+  }
+  
+  .orders-table tbody tr:hover {
+    background: #f9fafb;
+  }
+  
+  /* ID COLUMN */
+  .orders-table th:first-child,
+  .orders-table td:first-child {
+    width: 90px;
+    color: #6b7280;
+  }
+  
+  /* STATUS BADGE */
+  .order-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 120px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 600;
+    text-transform: capitalize;
+  }
+  
+  /* STATUS COLORS */
+  .status-PENDING {
+    background: #fef3c7;
+    color: #92400e;
+  }
+  
+  .status-CONFIRMED {
+    background: #dbeafe;
+    color: #1d4ed8;
+  }
+  
+  .status-PROCESSING {
+    background: #ede9fe;
+    color: #6d28d9;
+  }
+  
+  .status-IN_TRANSIT,
+  .status-OUT_FOR_DELIVERY {
+    background: #e0f2fe;
+    color: #0369a1;
+  }
+  
+  .status-DELIVERED {
+    background: #bbf7d0;
+    color: #15803d;
+  }
+  
+  /* STATUS SELECT */
+  .status-select {
+    padding: 4px 10px;
+    font-size: 11px;
+    border-radius: 999px;
+    border: 1px solid #e5e7eb;
+    background: #f9fafb;
+    cursor: pointer;
+  }
+  
+  /* EMPTY */
+  .orders-empty {
+    text-align: center;
+    padding: 24px;
+    color: #6b7280;
+  }
+
+  .customer-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+  }
+  
+  .customer-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    background: #4f46e5; /* same admin primary look */
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 14px;
+    flex-shrink: 0;
+  }
+  
+
+  /* Status Badge */
+.order-status {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 120px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 11px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-PENDING {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-CONFIRMED {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status-PROCESSING {
+  background: #ede9fe;
+  color: #6d28d9;
+}
+
+.status-IN_TRANSIT {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.status-DELIVERED {
+  background: #bbf7d0;
+  color: #15803d;
+}
+
+.status-CANCELED {
+  background: #fecaca;
+  color: #991b09;
+}
+
+/* Payment Badge */
+.payment-badge {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.payment-PENDING {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.payment-PAID {
+  background: #bbf7d0;
+  color: #047857;
+}
+
+.payment-FAILED {
+  background: #fecaca;
+  color: #991b09;
+}
+
+  /* RESPONSIVE */
+  @media (max-width: 768px) {
+    .orders-page {
+      padding: 16px;
+    }
+  
+    .orders-table th,
+    .orders-table td {
+      padding: 10px 12px;
+    }
+  }
+  

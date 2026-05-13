@@ -1,0 +1,347 @@
+/* ===== MAIN HEADING ===== */
+h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 25px;
+  color: #222;
+}
+
+/* ===== DASHBOARD GRID ===== */
+.dash-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+/* ===== DASHBOARD CARDS ===== */
+.dash-card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  cursor: pointer;
+  text-align: center;
+}
+
+.dash-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0px 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+/* ===== ICON ===== */
+.dash-icon {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+/* ===== TITLE ===== */
+.dash-title {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #444;
+}
+
+/* ===== VALUE ===== */
+.dash-value {
+  font-size: 26px;
+  font-weight: 700;
+  color: #333;
+}
+
+/* DIFFERENT CARD COLORS */
+.dash-products {
+  border-left: 6px solid #4e73df;
+}
+
+.dash-orders {
+  border-left: 6px solid #1cc88a;
+}
+
+.dash-revenue {
+  border-left: 6px solid #f6c23e;
+}
+
+/* ===================================================== */
+/* ===== ADMIN STYLE RECENT ORDERS SECTION (NEW) ======= */
+/* ===================================================== */
+
+.section-box {
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+/* Section Title */
+.section-box h2 {
+  padding: 20px 24px;
+  margin: 0;
+  font-size: 20px;
+  font-weight: 600;
+  color: #111827;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+/* Table Container */
+.dash-table-container {
+  overflow-x: auto;
+}
+
+/* Table */
+.dash-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+/* Table Header */
+.dash-table th {
+  background: #f9fafb;
+  padding: 16px 24px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+/* Table Body */
+.dash-table td {
+  padding: 16px 24px;
+  font-size: 15px;
+  color: #1f2937;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.dash-table tr:hover {
+  background: #f9fafb;
+}
+
+/* Order ID */
+.order-id {
+  font-weight: 600;
+  color: #111827;
+}
+
+/* Move Order ID slightly to the left */
+.dash-table td.order-id,
+.dash-table th.order-id {
+  text-align: left; /* reduce from 24px */
+}
+
+
+/* ===== STATUS BADGES ===== */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+/* Status Colors */
+.status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-processing {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.status-confirmed {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-delivered {
+  background: #a7f3d0;
+  color: #047857;
+}
+
+.status-cancelled {
+  background: #fecaca;
+  color: #991b09;
+}
+
+/* ===== EMPTY STATE ===== */
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #6b7280;
+  font-style: italic;
+}
+
+
+/* ===== CUSTOMER INFO  ===== */
+.customer-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.customer-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #4f46e5; /* same admin primary look */
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+/* Recent Orders Table Styles */
+.dash-table-container {
+  overflow-x: auto;
+}
+
+.dash-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.dash-table th {
+  background: #f9fafb;
+  padding: 16px 24px;
+  text-align: left;
+  font-size: 13px;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 2px solid #e5e7eb;
+  white-space: nowrap;
+}
+
+.dash-table td {
+  padding: 16px 24px;
+  font-size: 15px;
+  color: #1f2937;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.dash-table tr:hover {
+  background: #f9fafb;
+}
+
+/* Status and Payment Badges */
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.status-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.status-processing {
+  background: #dbeafe;
+  color: #1e40af;
+}
+
+.status-confirmed {
+  background: #d1fae5;
+  color: #065f46;
+}
+
+.status-delivered {
+  background: #a7f3d0;
+  color: #047857;
+}
+
+.status-cancelled {
+  background: #fecaca;
+  color: #991b09;
+}
+
+.payment-badge {
+  padding: 6px 12px;
+  border-radius: 9999px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.payment-pending {
+  background: #fef3c7;
+  color: #92400e;
+}
+
+.payment-completed {
+  background: #bbf7d0;
+  color: #047857;
+}
+
+.payment-failed {
+  background: #fecaca;
+  color: #991b09;
+}
+
+/* No data styling */
+.no-data {
+  text-align: center;
+  padding: 40px;
+  color: #6b7280;
+  font-style: italic;
+}
+
+/* Customer Avatar */
+.customer-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.customer-avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #4f46e5; /* same admin primary look */
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 600px) {
+  .dash-table th,
+  .dash-table td {
+    padding: 12px 14px;
+    font-size: 14px;
+  }
+
+  .dash-title {
+    font-size: 16px;
+  }
+
+  .dash-value {
+    font-size: 22px;
+  }
+
+  .dash-card {
+    padding: 20px;
+  }
+}
